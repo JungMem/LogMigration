@@ -1,9 +1,10 @@
-# Baremetal CPU/Memory migration spec (minimal baseline)
+# Baremetal CPU/Memory migration spec
 
 ## 목표
 - Baremetal benchmark ELF를 Machine A에서 실행하다가
   trigger로 CPU state + full memory를 Machine B로 넘겨 계속 실행하게 하는 baseline.
 - 검증은 `cpu.log` 와 `mem.log` 및 hash sidecar/append lines로 사용자가 직접 비교.
+
 
 ## CPU state 저장/적용
 ### 저장 시점 (TX)
